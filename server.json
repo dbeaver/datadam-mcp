@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dbeaver/datadam-mcp",
+  "title": "DataDam by DBeaver",
+  "description": "Explore database schemas and run SQL through DataDam from your AI client.",
+  "repository": {
+    "url": "https://github.com/dbeaver/datadam-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.datadam.com/mcp"
+    }
+  ]
+}
