@@ -5,7 +5,7 @@
 
 # DataDam MCP by DBeaver
 
-[DataDam] (https://datadam.com) is a companion to DBeaver that connects AI tools to local and remote databases. A single Model Context Protocol (MCP) configuration supports multiple database types. Users choose which database connections and data to share with their AI tools.
+[DataDam](https://datadam.com) is a companion to DBeaver that connects AI tools to local and remote databases. A single Model Context Protocol (MCP) configuration supports multiple database types. Users choose which database connections and data to share with their AI tools.
 
 All you need is DBeaver desktop ([Community](https://dbeaver.io) or [Professional](https://dbeaver.com)) 26.3.1 or newer.
 You can link it with DataDam server in a few clicks: https://docs.datadam.com/Dams/
