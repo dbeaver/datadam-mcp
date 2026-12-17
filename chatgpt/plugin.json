@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "datadam",
+  "version": "1.0.0",
+  "description": "Explore database schemas, run SQL, and analyze results through DataDam.",
+  "author": {
+    "name": "DBeaver",
+    "url": "https://dbeaver.com"
+  },
+  "homepage": "https://datadam.com",
+  "repository": "https://github.com/dbeaver/datadam-mcp",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DataDam",
+        "shortDescription": "Explore databases and run SQL",
+        "longDescription": "Use DataDam to explore tables and columns, write and run SQL, and analyze query results. Sign in with your DataDam account and choose an online Dam. Available connections and actions depend on your permissions and the tools enabled on that Dam.",
+        "developerName": "DBeaver",
+        "category": "Developer Tools",
+        "websiteURL": "https://datadam.com",
+        "supportURL": "https://datadam.com/contact-support",
+        "privacyPolicyURL": "https://datadam.com/privacy",
+        "termsOfServiceURL": "https://datadam.com/terms-of-use",
+        "defaultPrompt": [
+          "Which Dams are online?",
+          "Show me the database connections I can use.",
+          "Help me explore the tables in a database."
+        ],
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
