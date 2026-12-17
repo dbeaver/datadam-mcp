@@ -3,11 +3,26 @@
   "name": "io.github.dbeaver/datadam-mcp",
   "title": "DataDam by DBeaver",
   "description": "Explore database schemas and run SQL through DataDam from your AI client.",
+  "websiteUrl": "https://datadam.com",
+  "icons": [
+    {
+      "src": "https://datadam.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "light"
+    },
+    {
+      "src": "https://datadam.com/favicon-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "dark"
+    }
+  ],
   "repository": {
     "url": "https://github.com/dbeaver/datadam-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
