@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/datadam-dark.svg">
+  <img src="assets/datadam.svg" alt="DataDam" width="260">
+</picture>
+
 # DataDam MCP by DBeaver
 
 Connect your AI assistant to your databases through [DataDam](https://datadam.com).
