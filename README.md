@@ -8,6 +8,9 @@
 Connect your AI assistant to your databases through [DataDam](https://datadam.com).
 The MCP server runs remotely. You don't need to install a local MCP server or paste database credentials into chat.
 
+All you need is DBeaver desktop ([Community](https://dbeaver.io) or [Professional](https://dbeaver.com)) 26.3.1 or newer.
+You can link it with DataDam server in a few clicks: https://docs.datadam.com/Dams/
+
 ## Connect a client
 
 Enable MCP in DataDam and bring a Dam online with the database connections you want to use.
