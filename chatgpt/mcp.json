@@ -11,6 +11,7 @@
             "authorizationUrl": "https://sso.datadam.com/authorize",
             "tokenUrl": "https://sso.datadam.com/token",
             "registrationUrl": "https://sso.datadam.com/oauth/clients",
+            "resource": "https://mcp.datadam.com/mcp",
             "client": { "mode": "dcr" }
           }
         }
