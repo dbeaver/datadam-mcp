@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "datadam",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Explore database schemas, run SQL, and analyze results through DataDam.",
   "author": {
     "name": "DBeaver",
@@ -35,31 +35,31 @@
             {
               "description": "Discover online Dams with the signed-in reviewer account.",
               "prompt": "Which of my DataDam Dams are online right now?",
-              "tools_triggered": "list_dams",
+              "tools_triggered": "listDams",
               "expected_behavior": "List the online Dams visible to the reviewer by name. If none are online, say so."
             },
             {
               "description": "Find database connections on an online Dam with a sample database.",
               "prompt": "List the database connections on my first online Dam and show which project each belongs to.",
-              "tools_triggered": "list_dams, listDatasources",
+              "tools_triggered": "listDams, listDatasources",
               "expected_behavior": "Identify the selected Dam and show the connection names and corresponding project names or IDs returned for that Dam."
             },
             {
               "description": "Explore a sample database with at least one visible user table.",
               "prompt": "On my first online Dam, use the first sample connection. List up to five tables in its default schema without reading any rows.",
-              "tools_triggered": "list_dams, listDatasources, db_listTableNames",
+              "tools_triggered": "listDams, listDatasources, db_listTableNames",
               "expected_behavior": "Name the selected connection and show up to five actual table names. Do not query table contents."
             },
             {
               "description": "Inspect the structure of a table in the sample database.",
               "prompt": "Use the first sample connection on my first online Dam. Find the first table in the default schema alphabetically and show its columns and data types.",
-              "tools_triggered": "list_dams, listDatasources, db_listTableNames, db_getTableDetails",
+              "tools_triggered": "listDams, listDatasources, db_listTableNames, db_getTableDetails",
               "expected_behavior": "Identify the table and list its column names and database types from the returned metadata."
             },
             {
               "description": "Execute a read-only query on a sample connection that supports SELECT without FROM.",
               "prompt": "On the first sample connection on my first online Dam, run SELECT 6 * 7 AS answer and report the returned value.",
-              "tools_triggered": "list_dams, listDatasources, db_executeDQL",
+              "tools_triggered": "listDams, listDatasources, db_executeDQL",
               "expected_behavior": "Execute the query and report one row with the value 42. Do not substitute a mental calculation for a database result."
             }
           ],
