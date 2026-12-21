@@ -13,8 +13,8 @@
     "com.openai": {
       "interface": {
         "displayName": "DataDam",
-        "shortDescription": "Explore databases and run SQL",
-        "longDescription": "Use DataDam to explore tables and columns, write and run SQL, and analyze query results. Sign in with your DataDam account and choose an online Dam. Available connections and actions depend on your permissions and the tools enabled on that Dam.",
+        "shortDescription": "Securely connect AI tools to local and remote databases through a single Model Context Protocol (MCP) configuration which supports 100+ database types.",
+        "longDescription": "DataDam connects your AI tools to local and remote databases through a single universal MCP configuration, without a complex server setup. Keep your DBeaver settings in sync across devices and choose what data you share with your AI tools. Use DataDam to explore tables and columns, write and run SQL, and analyze query results. Sign in with your DataDam account and choose an online Dam. Available connections and actions depend on your permissions and the tools enabled on that Dam.",
         "developerName": "DBeaver Corp",
         "category": "Developer Tools",
         "websiteURL": "https://datadam.com",
