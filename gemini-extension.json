@@ -1,0 +1,14 @@
+{
+  "name": "datadam-mcp",
+  "version": "1.0.3",
+  "description": "Explore database schemas and run SQL through your DBeaver connections with DataDam.",
+  "mcpServers": {
+    "datadam": {
+      "httpUrl": "https://mcp.datadam.com/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["mcp:invoke"]
+      }
+    }
+  }
+}
